@@ -1,0 +1,5 @@
+[
+  {"order_id": 101, "customer_email": "ana@email.com", "amount": 150.50, "status": "paid"},
+  {"order_id": -5, "customer_email": "erro@email.com", "amount": -20.0, "status": "pending"},
+  {"order_id": 102, "customer_email": "carlos@email.com", "amount": 89.90, "status": "paid"}
+]

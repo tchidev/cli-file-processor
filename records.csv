@@ -1,0 +1,4 @@
+order_id,customer_email,amount,status
+201,mariana@email.com,320.00,paid
+abc,invalido@email.com,50.00,paid
+202,lucas@email.com,45.90,pending
